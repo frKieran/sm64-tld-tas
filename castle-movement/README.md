@@ -33,7 +33,7 @@ into Metal Cap after its first star, and it counts 2.
 | re_bt | Bob-omb Temple re-entry (used 5 times) | `re_bt.bt_reentry.0_97.m64` | 0.97 | 29 | 0.97 | Bob-omb Temple's star exit: hub 0x2A | hub pipe 0x05 → WF (24), the act select |
 | 05 | Bob-omb Temple → The White Abyss | `05.bt_to_wa.8_00.m64` | 8.00 | 240 | 8.00 | a Dream Realm star exit: hub 0x04 | hub door 0x08 → CCM (5), the act select |
 | re_wa | The White Abyss re-entry (used 6 times) | `re_wa.wa_reentry.4_53.m64` | 4.53 | 136 | 4.53 | The White Abyss's star exit: hub 0x4A | hub door 0x08 → CCM (5), the act select |
-| 06 | The White Abyss → Rainbow Road | `06.wa_to_rr.12_97.m64` | 12.97 | 389 | 12.97 | a Dream Realm star exit: hub 0x04 | hub warp 0x0D → hub node 0x0E, then the look-up warp 0xF2 → PSS (27), node 0x0A |
+| 06 | The White Abyss → Rainbow Road | `06.wa_to_rr.12_93.m64` | 12.93 | 388 | 12.93 | a Dream Realm star exit: hub 0x04 | hub warp 0x0D → hub node 0x0E, then the look-up warp 0xF2 → PSS (27), node 0x0A |
 | 07 | Rainbow Road → Vanishcap Ghostly Puzzle | `07.rr_to_vc.31_37.m64` | 31.37 | 941 | 32.73 | Rainbow Road's star exit: hub 0x1E | Dream Realm door 0x00 → VCUTM (18), node 0x0A |
 | 08 | Vanishcap Ghostly Puzzle → Metal Cap Sewers | `08.vc_to_mc.4_67.m64` | 4.67 | 140 | 4.67 | Vanishcap's star exit: Dream Realm 0x90 | Dream Realm door 0x01 → COTMC (28), node 0x0A |
 | 09 | Metal Cap Sewers → Wing Cap Windy Towers | `09.mc_to_wc.4_83.m64` | 4.83 | 145 | 4.83 | a Vanishcap star exit: Dream Realm 0x90, where Metal Cap's exit lands too | Dream Realm door 0x02 → TOTWC (29), node 0x0A |
@@ -96,9 +96,12 @@ of the Bob-omb Temple pipe.
     frame 998 instead of 1000. The 33.30 is in `archive/castle-movement/`, with a copy of `12.st` beside it.
 - **14 enters the B3 battle through level 6's fading warp**, not the B3 stage's pipe, which `bowser-levels/`'s battle
   state comes from.
-- **Six endings are faster since 2026-12-05** (Kieran's optimisation pass; each movie is the old one up to a few
+- **Seven endings are faster since 2026-12-05** (Kieran's optimisation pass; each movie is the old one up to a few
   frames before its warp, a new ending found on the exact sim and checked in Mupen, and the old fade after the warp,
   so each still ends on its standard boundary):
+  - 06, 12.93 (-1): from the pipe exit a punch, a jump, a dive and a rollout that land on the look-up floor a frame
+    sooner, with C-up on the landing; the camera's zoom-in press stays on 494, as in the 12.97. The 12.97 plays from
+    the `06.st` already in `archive/castle-movement/`.
   - 02, 9.40 (-8): the hyperspeed walk to the pipe's step, a crouch that kills the speed, and a backflip onto the step,
     then one walking frame into the pipe. The 9.67 stopped, jumped and kicked.
   - 03, 7.17 (-1): the stop in the pipe's column a frame sooner, a jump, and A+B into the hole.
