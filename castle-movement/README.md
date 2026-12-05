@@ -25,15 +25,15 @@ into Metal Cap after its first star, and it counts 2.
 |---|---|---|---|---|---|---|---|
 | 00 | Power-on → Playful Palace | `00.poweron_to_pp.5_07.m64` | 5.07 | 152 | 5.38 | power-on; the hub's file-load spawn | hub door 0x02 → BOB (9), the act select |
 | re_pp | Playful Palace re-entry (used 4 times) | `re_pp.pp_reentry.0_73.m64` | 0.73 | 22 | 0.73 | Playful Palace's star exit: hub 0x1A | hub door 0x02 → BOB (9), the act select |
-| 01 | Playful Palace → B1. In the Ghost House | `01.pp_to_b1.7_50.m64` | 7.50 | 225 | 7.50 | a Dream Realm star exit: hub node 0x04, the hub's centre | hub door 0x06 → BITDW (17), node 0x0A |
+| 01 | Playful Palace → B1. In the Ghost House | `01.pp_to_b1.7_47.m64` | 7.47 | 224 | 7.47 | a Dream Realm star exit: hub node 0x04, the hub's centre | hub door 0x06 → BITDW (17), node 0x0A |
 | 02 | B1. In the Ghost House → Gelato Beach | `02.b1_to_gb.9_40.m64` | 9.40 | 282 | 9.68 | B1's star exit: BITDW node 0x7B | Exit Course → hub 0x8D, then hub pipe 0x07 → JRB (12), the act select |
 | re_gb | Gelato Beach re-entry (used 6 times) | `re_gb.gb_reentry.0_63.m64` | 0.63 | 19 | 0.63 | Gelato Beach's star exit: hub 0x3A | hub pipe 0x07 → JRB (12), the act select |
-| 03 | Gelato Beach → Tick Tock Chaos | `03.gb_to_ttc.7_17.m64` | 7.17 | 215 | 7.17 | a Dream Realm star exit: hub 0x04 | hub pipe 0x88 → RR (15), node 0x0A |
+| 03 | Gelato Beach → Tick Tock Chaos | `03.gb_to_ttc.7_13.m64` | 7.13 | 214 | 7.13 | a Dream Realm star exit: hub 0x04 | hub pipe 0x88 → RR (15), node 0x0A |
 | 04 | Tick Tock Chaos → Bob-omb Temple | `04.ttc_to_bt.3_53.m64` | 3.53 | 106 | 3.53 | Tick Tock Chaos's star exit: hub 0x6A | hub pipe 0x05 → WF (24), the act select |
 | re_bt | Bob-omb Temple re-entry (used 5 times) | `re_bt.bt_reentry.0_97.m64` | 0.97 | 29 | 0.97 | Bob-omb Temple's star exit: hub 0x2A | hub pipe 0x05 → WF (24), the act select |
-| 05 | Bob-omb Temple → The White Abyss | `05.bt_to_wa.8_00.m64` | 8.00 | 240 | 8.00 | a Dream Realm star exit: hub 0x04 | hub door 0x08 → CCM (5), the act select |
+| 05 | Bob-omb Temple → The White Abyss | `05.bt_to_wa.7_97.m64` | 7.97 | 239 | 7.97 | a Dream Realm star exit: hub 0x04 | hub door 0x08 → CCM (5), the act select |
 | re_wa | The White Abyss re-entry (used 6 times) | `re_wa.wa_reentry.4_53.m64` | 4.53 | 136 | 4.53 | The White Abyss's star exit: hub 0x4A | hub door 0x08 → CCM (5), the act select |
-| 06 | The White Abyss → Rainbow Road | `06.wa_to_rr.12_93.m64` | 12.93 | 388 | 12.93 | a Dream Realm star exit: hub 0x04 | hub warp 0x0D → hub node 0x0E, then the look-up warp 0xF2 → PSS (27), node 0x0A |
+| 06 | The White Abyss → Rainbow Road | `06.wa_to_rr.12_90.m64` | 12.90 | 387 | 12.90 | a Dream Realm star exit: hub 0x04 | hub warp 0x0D → hub node 0x0E, then the look-up warp 0xF2 → PSS (27), node 0x0A |
 | 07 | Rainbow Road → Vanishcap Ghostly Puzzle | `07.rr_to_vc.31_37.m64` | 31.37 | 941 | 32.73 | Rainbow Road's star exit: hub 0x1E | Dream Realm door 0x00 → VCUTM (18), node 0x0A |
 | 08 | Vanishcap Ghostly Puzzle → Metal Cap Sewers | `08.vc_to_mc.4_67.m64` | 4.67 | 140 | 4.67 | Vanishcap's star exit: Dream Realm 0x90 | Dream Realm door 0x01 → COTMC (28), node 0x0A |
 | 09 | Metal Cap Sewers → Wing Cap Windy Towers | `09.mc_to_wc.4_83.m64` | 4.83 | 145 | 4.83 | a Vanishcap star exit: Dream Realm 0x90, where Metal Cap's exit lands too | Dream Realm door 0x02 → TOTWC (29), node 0x0A |
@@ -114,6 +114,11 @@ of the Bob-omb Temple pipe.
     against -483), the pocket left on 209, then a jump kick, a dive and a backward rollout up the slope, stopping at
     the wall under the pipe on 231 (the 3.80: 234). His draft ended there; the jump straight into the pipe on 241
     (no punch, no kick) was found on the exact sim and checked in Mupen. Rerecords 381 (his draft's header).
+  - **01, 03, 05 and 06 are a frame faster since the same day** (7.47, 7.13, 7.97, 12.90): the four share the
+    centre spawn's bridge-BLJ setup (inputs 150-296), whose long jump onto the bridge step now lands where the
+    Exit Course one does (x 4983.8 against 4973.8), so the wall push puts Mario in the BLJ corner a frame sooner
+    and the first press comes on input 282 (its stick (11,127) keeps the chain's state: the chain, the pinned
+    frames and the walk out replay a frame sooner). Checked in Mupen; all marked optimised.
   - The old movies are in `archive/castle-movement/` with copies of their states. The 5.27 of 10 is
     `10toad.toad_to_mos.5_27.m64` with `10toad.st` there, since `10.st` there is the Wing Cap movie's; the 33.23 of 12
     plays from the `12.st` already there.
