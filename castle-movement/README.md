@@ -98,7 +98,8 @@ of the Bob-omb Temple pipe.
   state comes from.
 - **Seven endings are faster since 2026-12-05** (Kieran's optimisation pass; each movie is the old one up to a few
   frames before its warp, a new ending found on the exact sim and checked in Mupen, and the old fade after the warp,
-  so each still ends on its standard boundary):
+  so each still ends on its standard boundary; all seven are marked optimised since then, on the sheet and in
+  the manifest):
   - 06, 12.93 (-1): from the pipe exit a punch, a jump, a dive and a rollout that land on the look-up floor a frame
     sooner, with C-up on the landing; the camera's zoom-in press stays on 494, as in the 12.97. The 12.97 plays from
     the `06.st` already in `archive/castle-movement/`.
