@@ -26,10 +26,10 @@ into Metal Cap after its first star, and it counts 2.
 | 00 | Power-on → Playful Palace | `00.poweron_to_pp.5_07.m64` | 5.07 | 152 | 5.38 | power-on; the hub's file-load spawn | hub door 0x02 → BOB (9), the act select |
 | re_pp | Playful Palace re-entry (used 4 times) | `re_pp.pp_reentry.0_73.m64` | 0.73 | 22 | 0.73 | Playful Palace's star exit: hub 0x1A | hub door 0x02 → BOB (9), the act select |
 | 01 | Playful Palace → B1. In the Ghost House | `01.pp_to_b1.7_50.m64` | 7.50 | 225 | 7.50 | a Dream Realm star exit: hub node 0x04, the hub's centre | hub door 0x06 → BITDW (17), node 0x0A |
-| 02 | B1. In the Ghost House → Gelato Beach | `02.b1_to_gb.9_67.m64` | 9.67 | 290 | 9.95 | B1's star exit: BITDW node 0x7B | Exit Course → hub 0x8D, then hub pipe 0x07 → JRB (12), the act select |
+| 02 | B1. In the Ghost House → Gelato Beach | `02.b1_to_gb.9_40.m64` | 9.40 | 282 | 9.68 | B1's star exit: BITDW node 0x7B | Exit Course → hub 0x8D, then hub pipe 0x07 → JRB (12), the act select |
 | re_gb | Gelato Beach re-entry (used 6 times) | `re_gb.gb_reentry.0_63.m64` | 0.63 | 19 | 0.63 | Gelato Beach's star exit: hub 0x3A | hub pipe 0x07 → JRB (12), the act select |
-| 03 | Gelato Beach → Tick Tock Chaos | `03.gb_to_ttc.7_20.m64` | 7.20 | 216 | 7.20 | a Dream Realm star exit: hub 0x04 | hub pipe 0x88 → RR (15), node 0x0A |
-| 04 | Tick Tock Chaos → Bob-omb Temple | `04.ttc_to_bt.3_87.m64` | 3.87 | 116 | 3.87 | Tick Tock Chaos's star exit: hub 0x6A | hub pipe 0x05 → WF (24), the act select |
+| 03 | Gelato Beach → Tick Tock Chaos | `03.gb_to_ttc.7_17.m64` | 7.17 | 215 | 7.17 | a Dream Realm star exit: hub 0x04 | hub pipe 0x88 → RR (15), node 0x0A |
+| 04 | Tick Tock Chaos → Bob-omb Temple | `04.ttc_to_bt.3_80.m64` | 3.80 | 114 | 3.80 | Tick Tock Chaos's star exit: hub 0x6A | hub pipe 0x05 → WF (24), the act select |
 | re_bt | Bob-omb Temple re-entry (used 5 times) | `re_bt.bt_reentry.0_97.m64` | 0.97 | 29 | 0.97 | Bob-omb Temple's star exit: hub 0x2A | hub pipe 0x05 → WF (24), the act select |
 | 05 | Bob-omb Temple → The White Abyss | `05.bt_to_wa.8_00.m64` | 8.00 | 240 | 8.00 | a Dream Realm star exit: hub 0x04 | hub door 0x08 → CCM (5), the act select |
 | re_wa | The White Abyss re-entry (used 6 times) | `re_wa.wa_reentry.4_53.m64` | 4.53 | 136 | 4.53 | The White Abyss's star exit: hub 0x4A | hub door 0x08 → CCM (5), the act select |
@@ -37,11 +37,11 @@ into Metal Cap after its first star, and it counts 2.
 | 07 | Rainbow Road → Vanishcap Ghostly Puzzle | `07.rr_to_vc.31_37.m64` | 31.37 | 941 | 32.73 | Rainbow Road's star exit: hub 0x1E | Dream Realm door 0x00 → VCUTM (18), node 0x0A |
 | 08 | Vanishcap Ghostly Puzzle → Metal Cap Sewers | `08.vc_to_mc.4_67.m64` | 4.67 | 140 | 4.67 | Vanishcap's star exit: Dream Realm 0x90 | Dream Realm door 0x01 → COTMC (28), node 0x0A |
 | 09 | Metal Cap Sewers → Wing Cap Windy Towers | `09.mc_to_wc.4_83.m64` | 4.83 | 145 | 4.83 | a Vanishcap star exit: Dream Realm 0x90, where Metal Cap's exit lands too | Dream Realm door 0x02 → TOTWC (29), node 0x0A |
-| 10 | The Dream Realm Toad → Mountain of Serenity | `10.toad_to_mos.5_27.m64` | 5.27 | 158 | 5.27 | the Toad star's no-exit dance | Dream Realm pipe 0x03 → TTM (36), node 0x0A |
+| 10 | The Dream Realm Toad → Mountain of Serenity | `10.toad_to_mos.5_17.m64` | 5.17 | 155 | 5.17 | the Toad star's no-exit dance | Dream Realm pipe 0x03 → TTM (36), node 0x0A |
 | 11 | B2. Into the Mountain Temple - Battle → B3. The Nightmare Realm | `11.b2battle_to_b3.19_37.m64` | 19.37 | 581 | 19.80 | B2's star exit: Mountain of Serenity 0x0E | level 6 door 0x0E → BITS (21), node 0x0A |
-| 12 | B3. The Nightmare Realm → Goombas Lair | `12.b3_to_gl.33_23.m64` | 33.23 | 997 | 34.45 | the B3 stage with Exit Course under way | courtyard pipe 0x02 → SA (20), node 0x0A |
+| 12 | B3. The Nightmare Realm → Goombas Lair | `12.b3_to_gl.33_13.m64` | 33.13 | 994 | 34.35 | the B3 stage with Exit Course under way | courtyard pipe 0x02 → SA (20), node 0x0A |
 | 13 | Goombas Lair → Cyberwave Trial | `13.gl_to_cwt.5_50.m64` | 5.50 | 165 | 5.50 | Goombas Lair's star exit: courtyard 0x1C | courtyard fading warp 0x45 → SSL (8), node 0x0A |
-| 14 | Cyberwave Trial → B3. The Nightmare Realm - Battle | `14.cwt_to_b3battle.20_10.m64` | 20.10 | 603 | 20.72 | Cyberwave Trial's star exit: courtyard 0x1C | level 6 fading warp 0x45 → BOWSER_3 (34), node 0x0A |
+| 14 | Cyberwave Trial → B3. The Nightmare Realm - Battle | `14.cwt_to_b3battle.19_97.m64` | 19.97 | 599 | 20.58 | Cyberwave Trial's star exit: courtyard 0x1C | level 6 fading warp 0x45 → BOWSER_3 (34), node 0x0A |
 
 An unfinished variant of 04 is in `wip/`: `wip/castle04.ttc_to_bt.1.m64` with `wip/castle04.st`, which ends short
 of the Bob-omb Temple pipe.
@@ -96,3 +96,15 @@ of the Bob-omb Temple pipe.
     frame 998 instead of 1000. The 33.30 is in `archive/castle-movement/`, with a copy of `12.st` beside it.
 - **14 enters the B3 battle through level 6's fading warp**, not the B3 stage's pipe, which `bowser-levels/`'s battle
   state comes from.
+- **Six endings are faster since 2026-12-05** (Kieran's optimisation pass; each movie is the old one up to a few
+  frames before its warp, a new ending found on the exact sim and checked in Mupen, and the old fade after the warp,
+  so each still ends on its standard boundary):
+  - 02, 9.40 (-8): the hyperspeed walk to the pipe's step, a crouch that kills the speed, and a backflip onto the step,
+    then one walking frame into the pipe. The 9.67 stopped, jumped and kicked.
+  - 03, 7.17 (-1): the stop in the pipe's column a frame sooner, a jump, and A+B into the hole.
+  - 04, 3.80 (-2), 10, 5.17 (-3) and 14, 19.97 (-4): a jump with no kick that lands or drops into the pipe (04 and
+    10 also reach the wall a frame sooner; 14's is the courtyard pipe, and its level-6 leg is unchanged).
+  - 12, 33.13 (-3): after the pipe BLJ, the jump a frame sooner and the kick on its fourth frame.
+  - The old movies are in `archive/castle-movement/` with copies of their states. The 5.27 of 10 is
+    `10toad.toad_to_mos.5_27.m64` with `10toad.st` there, since `10.st` there is the Wing Cap movie's; the 33.23 of 12
+    plays from the `12.st` already there.
