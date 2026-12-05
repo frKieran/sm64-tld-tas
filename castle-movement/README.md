@@ -29,7 +29,7 @@ into Metal Cap after its first star, and it counts 2.
 | 02 | B1. In the Ghost House → Gelato Beach | `02.b1_to_gb.9_40.m64` | 9.40 | 282 | 9.68 | B1's star exit: BITDW node 0x7B | Exit Course → hub 0x8D, then hub pipe 0x07 → JRB (12), the act select |
 | re_gb | Gelato Beach re-entry (used 6 times) | `re_gb.gb_reentry.0_63.m64` | 0.63 | 19 | 0.63 | Gelato Beach's star exit: hub 0x3A | hub pipe 0x07 → JRB (12), the act select |
 | 03 | Gelato Beach → Tick Tock Chaos | `03.gb_to_ttc.7_17.m64` | 7.17 | 215 | 7.17 | a Dream Realm star exit: hub 0x04 | hub pipe 0x88 → RR (15), node 0x0A |
-| 04 | Tick Tock Chaos → Bob-omb Temple | `04.ttc_to_bt.3_80.m64` | 3.80 | 114 | 3.80 | Tick Tock Chaos's star exit: hub 0x6A | hub pipe 0x05 → WF (24), the act select |
+| 04 | Tick Tock Chaos → Bob-omb Temple | `04.ttc_to_bt.3_53.m64` | 3.53 | 106 | 3.53 | Tick Tock Chaos's star exit: hub 0x6A | hub pipe 0x05 → WF (24), the act select |
 | re_bt | Bob-omb Temple re-entry (used 5 times) | `re_bt.bt_reentry.0_97.m64` | 0.97 | 29 | 0.97 | Bob-omb Temple's star exit: hub 0x2A | hub pipe 0x05 → WF (24), the act select |
 | 05 | Bob-omb Temple → The White Abyss | `05.bt_to_wa.8_00.m64` | 8.00 | 240 | 8.00 | a Dream Realm star exit: hub 0x04 | hub door 0x08 → CCM (5), the act select |
 | re_wa | The White Abyss re-entry (used 6 times) | `re_wa.wa_reentry.4_53.m64` | 4.53 | 136 | 4.53 | The White Abyss's star exit: hub 0x4A | hub door 0x08 → CCM (5), the act select |
@@ -108,6 +108,11 @@ of the Bob-omb Temple pipe.
   - 04, 3.80 (-2), 10, 5.17 (-3) and 14, 19.97 (-4): a jump with no kick that lands or drops into the pipe (04 and
     10 also reach the wall a frame sooner; 14's is the courtyard pipe, and its level-6 leg is unchanged).
   - 12, 33.13 (-3): after the pipe BLJ, the jump a frame sooner and the kick on its fourth frame.
+  - **04 is 3.53 since the same day (-8 on the 3.80, -10 on ChouxZi3's 3.87):** Kieran's faster BLJ exit, from his
+    draft of 2026-11-18 (`04.ttc_to_bt.3_87 - Copy (2)`, recovered from Mupen's backups): one more press (-717
+    against -483), the pocket left on 209, then a jump kick, a dive and a backward rollout up the slope, stopping at
+    the wall under the pipe on 231 (the 3.80: 234). His draft ended there; the jump straight into the pipe on 241
+    (no punch, no kick) was found on the exact sim and checked in Mupen. Rerecords 381 (his draft's header).
   - The old movies are in `archive/castle-movement/` with copies of their states. The 5.27 of 10 is
     `10toad.toad_to_mos.5_27.m64` with `10toad.st` there, since `10.st` there is the Wing Cap movie's; the 33.23 of 12
     plays from the `12.st` already there.
