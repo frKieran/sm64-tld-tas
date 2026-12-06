@@ -40,7 +40,7 @@ into Metal Cap after its first star, and it counts 2.
 | 10 | The Dream Realm Toad → Mountain of Serenity | `10.toad_to_mos.5_17.m64` | 5.17 | 155 | 5.17 | the Toad star's no-exit dance | Dream Realm pipe 0x03 → TTM (36), node 0x0A |
 | 11 | B2. Into the Mountain Temple - Battle → B3. The Nightmare Realm | `11.b2battle_to_b3.19_37.m64` | 19.37 | 581 | 19.80 | B2's star exit: Mountain of Serenity 0x0E | level 6 door 0x0E → BITS (21), node 0x0A |
 | 12 | B3. The Nightmare Realm → Goombas Lair | `12.b3_to_gl.33_13.m64` | 33.13 | 994 | 34.35 | the B3 stage with Exit Course under way | courtyard pipe 0x02 → SA (20), node 0x0A |
-| 13 | Goombas Lair → Cyberwave Trial | `13.gl_to_cwt.5_50.m64` | 5.50 | 165 | 5.50 | Goombas Lair's star exit: courtyard 0x1C | courtyard fading warp 0x45 → SSL (8), node 0x0A |
+| 13 | Goombas Lair → Cyberwave Trial | `13.gl_to_cwt.5_37.m64` | 5.37 | 161 | 5.37 | Goombas Lair's star exit: courtyard 0x1C | courtyard fading warp 0x45 → SSL (8), node 0x0A |
 | 14 | Cyberwave Trial → B3. The Nightmare Realm - Battle | `14.cwt_to_b3battle.19_97.m64` | 19.97 | 599 | 20.58 | Cyberwave Trial's star exit: courtyard 0x1C | level 6 fading warp 0x45 → BOWSER_3 (34), node 0x0A |
 
 An unfinished variant of 04 is in `wip/`: `wip/castle04.ttc_to_bt.1.m64` with `wip/castle04.st`, which ends short
@@ -119,6 +119,12 @@ of the Bob-omb Temple pipe.
     Exit Course one does (x 4983.8 against 4973.8), so the wall push puts Mario in the BLJ corner a frame sooner
     and the first press comes on input 282 (its stick (11,127) keeps the chain's state: the chain, the pinned
     frames and the walk out replay a frame sooner). Checked in Mupen; all marked optimised.
+  - **13 is 5.37 since 2026-12-06 (-4 on ChouxZi3's 5.50), Kieran's:** the C-up stop (first person waits out the
+    camera's 16-frame transition) is replaced by a stop the fading warp takes sooner: a jump at hyperspeed to cut the
+    speed once, a crouch slide (its speed capped at 100), A+B from the slide (a punch that A held turns into the jump
+    kick at once, keeping the speed), the kick over the pad's edge, the freefall land stop on the pad, a walking frame
+    and Z (crouching), the fade on 307. It ends on the same boundary as the 5.50 (the last frame before Cyberwave
+    Trial loads). 08, 09 and 13 are marked optimised (Kieran's call), on the sheet and in the manifest.
   - The old movies are in `archive/castle-movement/` with copies of their states. The 5.27 of 10 is
     `10toad.toad_to_mos.5_27.m64` with `10toad.st` there, since `10.st` there is the Wing Cap movie's; the 33.23 of 12
     plays from the `12.st` already there.
