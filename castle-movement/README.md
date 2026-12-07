@@ -34,7 +34,7 @@ into Metal Cap after its first star, and it counts 2.
 | 05 | Bob-omb Temple → The White Abyss | `05.bt_to_wa.7_97.m64` | 7.97 | 239 | 7.97 | a Dream Realm star exit: hub 0x04 | hub door 0x08 → CCM (5), the act select |
 | re_wa | The White Abyss re-entry (used 6 times) | `re_wa.wa_reentry.4_53.m64` | 4.53 | 136 | 4.53 | The White Abyss's star exit: hub 0x4A | hub door 0x08 → CCM (5), the act select |
 | 06 | The White Abyss → Rainbow Road | `06.wa_to_rr.12_90.m64` | 12.90 | 387 | 12.90 | a Dream Realm star exit: hub 0x04 | hub warp 0x0D → hub node 0x0E, then the look-up warp 0xF2 → PSS (27), node 0x0A |
-| 07 | Rainbow Road → Vanishcap Ghostly Puzzle | `07.rr_to_vc.31_37.m64` | 31.37 | 941 | 32.73 | Rainbow Road's star exit: hub 0x1E | Dream Realm door 0x00 → VCUTM (18), node 0x0A |
+| 07 | Rainbow Road → Vanishcap Ghostly Puzzle | `07.rr_to_vc.30_67.m64` | 30.67 | 920 | 32.03 | Rainbow Road's star exit: hub 0x1E | Dream Realm door 0x00 → VCUTM (18), node 0x0A |
 | 08 | Vanishcap Ghostly Puzzle → Metal Cap Sewers | `08.vc_to_mc.4_67.m64` | 4.67 | 140 | 4.67 | Vanishcap's star exit: Dream Realm 0x90 | Dream Realm door 0x01 → COTMC (28), node 0x0A |
 | 09 | Metal Cap Sewers → Wing Cap Windy Towers | `09.mc_to_wc.4_83.m64` | 4.83 | 145 | 4.83 | a Vanishcap star exit: Dream Realm 0x90, where Metal Cap's exit lands too | Dream Realm door 0x02 → TOTWC (29), node 0x0A |
 | 10 | The Dream Realm Toad → Mountain of Serenity | `10.toad_to_mos.5_17.m64` | 5.17 | 155 | 5.17 | the Toad star's no-exit dance | Dream Realm pipe 0x03 → TTM (36), node 0x0A |
@@ -125,6 +125,14 @@ of the Bob-omb Temple pipe.
     kick at once, keeping the speed), the kick over the pad's edge, the freefall land stop on the pad, a walking frame
     and Z (crouching), the fade on 307. It ends on the same boundary as the 5.50 (the last frame before Cyberwave
     Trial loads). 08, 09 and 13 are marked optimised (Kieran's call), on the sheet and in the manifest.
+  - **07 is 30.67 since 2026-12-07 (-21 on ChouxZi3's 31.37), Kieran's:** 5 frames on the hub walk to The White Abyss
+    and 16 in the Dream Realm. The hub walk is Kieran's line, annealed in the exact sim: the door on
+    513 instead of 518. In the Dream Realm, the jump kick off the spawn lands for a turn by the low rim, a side flip dive
+    along the rim faces Mario along it at once, the rollout cancels on the rim, and the long jump comes straight out
+    of the crouch slide, held forward about four frames and then back. Ten BLJ presses of one quarter step each reach
+    -404, all six landing frames stay on the rim, and a walking frame turns off it into freefall, the old crossing 16
+    frames sooner. Checked in Mupen; it ends on the same boundary as the 31.37 (the last frame before Vanishcap
+    Ghostly Puzzle loads). Marked optimised (Kieran's call), on the sheet and in the manifest.
   - The old movies are in `archive/castle-movement/` with copies of their states. The 5.27 of 10 is
     `10toad.toad_to_mos.5_27.m64` with `10toad.st` there, since `10.st` there is the Wing Cap movie's; the 33.23 of 12
     plays from the `12.st` already there.
