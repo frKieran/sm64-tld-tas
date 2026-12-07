@@ -26,7 +26,7 @@ into Metal Cap after its first star, and it counts 2.
 | 00 | Power-on → Playful Palace | `00.poweron_to_pp.5_07.m64` | 5.07 | 152 | 5.38 | power-on; the hub's file-load spawn | hub door 0x02 → BOB (9), the act select |
 | re_pp | Playful Palace re-entry (used 4 times) | `re_pp.pp_reentry.0_73.m64` | 0.73 | 22 | 0.73 | Playful Palace's star exit: hub 0x1A | hub door 0x02 → BOB (9), the act select |
 | 01 | Playful Palace → B1. In the Ghost House | `01.pp_to_b1.7_47.m64` | 7.47 | 224 | 7.47 | a Dream Realm star exit: hub node 0x04, the hub's centre | hub door 0x06 → BITDW (17), node 0x0A |
-| 02 | B1. In the Ghost House → Gelato Beach | `02.b1_to_gb.9_40.m64` | 9.40 | 282 | 9.68 | B1's star exit: BITDW node 0x7B | Exit Course → hub 0x8D, then hub pipe 0x07 → JRB (12), the act select |
+| 02 | B1. In the Ghost House → Gelato Beach | `02.b1_to_gb.9_30.m64` | 9.30 | 279 | 9.58 | B1's star exit: BITDW node 0x7B | Exit Course → hub 0x8D, then hub pipe 0x07 → JRB (12), the act select |
 | re_gb | Gelato Beach re-entry (used 6 times) | `re_gb.gb_reentry.0_63.m64` | 0.63 | 19 | 0.63 | Gelato Beach's star exit: hub 0x3A | hub pipe 0x07 → JRB (12), the act select |
 | 03 | Gelato Beach → Tick Tock Chaos | `03.gb_to_ttc.7_13.m64` | 7.13 | 214 | 7.13 | a Dream Realm star exit: hub 0x04 | hub pipe 0x88 → RR (15), node 0x0A |
 | 04 | Tick Tock Chaos → Bob-omb Temple | `04.ttc_to_bt.3_53.m64` | 3.53 | 106 | 3.53 | Tick Tock Chaos's star exit: hub 0x6A | hub pipe 0x05 → WF (24), the act select |
@@ -133,6 +133,11 @@ of the Bob-omb Temple pipe.
     -404, all six landing frames stay on the rim, and a walking frame turns off it into freefall, the old crossing 16
     frames sooner. Checked in Mupen; it ends on the same boundary as the 31.37 (the last frame before Vanishcap
     Ghostly Puzzle loads). Marked optimised (Kieran's call), on the sheet and in the manifest.
+  - **02 is 9.30 since 2026-12-07 (-3 on the 9.40), Kieran's:** at the Gelato Beach pipe the crouch comes a frame sooner,
+    the backflip lands on its second air frame on the lid's corner (-1488, -5092), where neither side wall pushes, and
+    the walking frame off the rim is pushed into the warp at once by two inner walls at the hole's corner (-1520, -5144).
+    The hub walk takes the arch on a diagonal, so the turn round the hill to the gate starts sooner (a frame). Checked
+    in Mupen; it ends on the same boundary as the 9.40. The 9.40 plays from the `02.st` in `archive/castle-movement/`.
   - The old movies are in `archive/castle-movement/` with copies of their states. The 5.27 of 10 is
     `10toad.toad_to_mos.5_27.m64` with `10toad.st` there, since `10.st` there is the Wing Cap movie's; the 33.23 of 12
     plays from the `12.st` already there.
