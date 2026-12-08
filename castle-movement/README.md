@@ -34,12 +34,12 @@ into Metal Cap after its first star, and it counts 2.
 | 05 | Bob-omb Temple → The White Abyss | `05.bt_to_wa.7_50.m64` | 7.50 | 225 | 7.50 | a Dream Realm star exit: hub 0x04 | hub door 0x08 → CCM (5), the act select |
 | re_wa | The White Abyss re-entry (used 6 times) | `re_wa.wa_reentry.4_53.m64` | 4.53 | 136 | 4.53 | The White Abyss's star exit: hub 0x4A | hub door 0x08 → CCM (5), the act select |
 | 06 | The White Abyss → Rainbow Road | `06.wa_to_rr.12_30.m64` | 12.30 | 369 | 12.30 | a Dream Realm star exit: hub 0x04 | hub warp 0x0D → hub node 0x0E, then the look-up warp 0xF2 → PSS (27), node 0x0A |
-| 07 | Rainbow Road → Vanishcap Ghostly Puzzle | `07.rr_to_vc.30_63.m64` | 30.63 | 919 | 32.00 | Rainbow Road's star exit: hub 0x1E | Dream Realm door 0x00 → VCUTM (18), node 0x0A |
+| 07 | Rainbow Road → Vanishcap Ghostly Puzzle | `07.rr_to_vc.28_80.m64` | 28.80 | 864 | 30.17 | Rainbow Road's star exit: hub 0x1E | Dream Realm door 0x00 → VCUTM (18), node 0x0A |
 | 08 | Vanishcap Ghostly Puzzle → Metal Cap Sewers | `08.vc_to_mc.4_60.m64` | 4.60 | 138 | 4.60 | Vanishcap's star exit: Dream Realm 0x90 | Dream Realm door 0x01 → COTMC (28), node 0x0A |
 | 09 | Metal Cap Sewers → Wing Cap Windy Towers | `09.mc_to_wc.4_77.m64` | 4.77 | 143 | 4.77 | a Vanishcap star exit: Dream Realm 0x90, where Metal Cap's exit lands too | Dream Realm door 0x02 → TOTWC (29), node 0x0A |
 | 10 | The Dream Realm Toad → Mountain of Serenity | `10.toad_to_mos.4_73.m64` | 4.73 | 142 | 4.73 | the Toad star's no-exit dance | Dream Realm pipe 0x03 → TTM (36), node 0x0A |
 | 11 | B2. Into the Mountain Temple - Battle → B3. The Nightmare Realm | `11.b2battle_to_b3.19_37.m64` | 19.37 | 581 | 19.80 | B2's star exit: Mountain of Serenity 0x0E | level 6 door 0x0E → BITS (21), node 0x0A |
-| 12 | B3. The Nightmare Realm → Goombas Lair | `12.b3_to_gl.32_60.m64` | 32.60 | 978 | 33.82 | the B3 stage with Exit Course under way | courtyard pipe 0x02 → SA (20), node 0x0A |
+| 12 | B3. The Nightmare Realm → Goombas Lair | `12.b3_to_gl.30_77.m64` | 30.77 | 923 | 31.98 | the B3 stage with Exit Course under way | courtyard pipe 0x02 → SA (20), node 0x0A |
 | 13 | Goombas Lair → Cyberwave Trial | `13.gl_to_cwt.5_37.m64` | 5.37 | 161 | 5.37 | Goombas Lair's star exit: courtyard 0x1C | courtyard fading warp 0x45 → SSL (8), node 0x0A |
 | 14 | Cyberwave Trial → B3. The Nightmare Realm - Battle | `14.cwt_to_b3battle.19_80.m64` | 19.80 | 594 | 20.42 | Cyberwave Trial's star exit: courtyard 0x1C | level 6 fading warp 0x45 → BOWSER_3 (34), node 0x0A |
 
