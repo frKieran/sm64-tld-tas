@@ -29,7 +29,7 @@ into Metal Cap after its first star, and it counts 2.
 | 02 | B1. In the Ghost House → Gelato Beach | `02.b1_to_gb.9_30.m64` | 9.30 | 279 | 9.58 | B1's star exit: BITDW node 0x7B | Exit Course → hub 0x8D, then hub pipe 0x07 → JRB (12), the act select |
 | re_gb | Gelato Beach re-entry (used 6 times) | `re_gb.gb_reentry.0_63.m64` | 0.63 | 19 | 0.63 | Gelato Beach's star exit: hub 0x3A | hub pipe 0x07 → JRB (12), the act select |
 | 03 | Gelato Beach → Tick Tock Chaos | `03.gb_to_ttc.6_77.m64` | 6.77 | 203 | 6.77 | a Dream Realm star exit: hub 0x04 | hub pipe 0x88 → RR (15), node 0x0A |
-| 04 | Tick Tock Chaos → Bob-omb Temple | `04.ttc_to_bt.3_40.m64` | 3.40 | 102 | 3.40 | Tick Tock Chaos's star exit: hub 0x6A | hub pipe 0x05 → WF (24), the act select |
+| 04 | Tick Tock Chaos → Bob-omb Temple | `04.ttc_to_bt.3_30.m64` | 3.30 | 99 | 3.30 | Tick Tock Chaos's star exit: hub 0x6A | hub pipe 0x05 → WF (24), the act select |
 | re_bt | Bob-omb Temple re-entry (used 5 times) | `re_bt.bt_reentry.0_93.m64` | 0.93 | 28 | 0.93 | Bob-omb Temple's star exit: hub 0x2A | hub pipe 0x05 → WF (24), the act select |
 | 05 | Bob-omb Temple → The White Abyss | `05.bt_to_wa.7_50.m64` | 7.50 | 225 | 7.50 | a Dream Realm star exit: hub 0x04 | hub door 0x08 → CCM (5), the act select |
 | re_wa | The White Abyss re-entry (used 6 times) | `re_wa.wa_reentry.4_53.m64` | 4.53 | 136 | 4.53 | The White Abyss's star exit: hub 0x4A | hub door 0x08 → CCM (5), the act select |
@@ -37,7 +37,7 @@ into Metal Cap after its first star, and it counts 2.
 | 07 | Rainbow Road → Vanishcap Ghostly Puzzle | `07.rr_to_vc.30_63.m64` | 30.63 | 919 | 32.00 | Rainbow Road's star exit: hub 0x1E | Dream Realm door 0x00 → VCUTM (18), node 0x0A |
 | 08 | Vanishcap Ghostly Puzzle → Metal Cap Sewers | `08.vc_to_mc.4_60.m64` | 4.60 | 138 | 4.60 | Vanishcap's star exit: Dream Realm 0x90 | Dream Realm door 0x01 → COTMC (28), node 0x0A |
 | 09 | Metal Cap Sewers → Wing Cap Windy Towers | `09.mc_to_wc.4_77.m64` | 4.77 | 143 | 4.77 | a Vanishcap star exit: Dream Realm 0x90, where Metal Cap's exit lands too | Dream Realm door 0x02 → TOTWC (29), node 0x0A |
-| 10 | The Dream Realm Toad → Mountain of Serenity | `10.toad_to_mos.4_93.m64` | 4.93 | 148 | 4.93 | the Toad star's no-exit dance | Dream Realm pipe 0x03 → TTM (36), node 0x0A |
+| 10 | The Dream Realm Toad → Mountain of Serenity | `10.toad_to_mos.4_73.m64` | 4.73 | 142 | 4.73 | the Toad star's no-exit dance | Dream Realm pipe 0x03 → TTM (36), node 0x0A |
 | 11 | B2. Into the Mountain Temple - Battle → B3. The Nightmare Realm | `11.b2battle_to_b3.19_37.m64` | 19.37 | 581 | 19.80 | B2's star exit: Mountain of Serenity 0x0E | level 6 door 0x0E → BITS (21), node 0x0A |
 | 12 | B3. The Nightmare Realm → Goombas Lair | `12.b3_to_gl.32_60.m64` | 32.60 | 978 | 33.82 | the B3 stage with Exit Course under way | courtyard pipe 0x02 → SA (20), node 0x0A |
 | 13 | Goombas Lair → Cyberwave Trial | `13.gl_to_cwt.5_37.m64` | 5.37 | 161 | 5.37 | Goombas Lair's star exit: courtyard 0x1C | courtyard fading warp 0x45 → SSL (8), node 0x0A |
@@ -154,6 +154,10 @@ of the Bob-omb Temple pipe.
       the seam of two inner walls (z 7208) and the outer wall on one quarter step.
   - **06 is 12.30 since 2026-12-07** (14 frames): the C-up slide climbs the hill at up to about -290, so two jumps slow Mario down
     instead of three, and he leaves the hill over its side edge, lower, straight into the pipe's fall.
-  - The old movies are in `archive/castle-movement/` with copies of their states. The 5.27 and 5.17 of 10 are
+  - **04 is 3.30 since 2026-12-07** (3 frames): idle in the tunnel and the first landing a frame sooner each, so the BLJ ends on 201, and the
+    backflip's seven-frame way into the pipe. R on 201 is only for the camera.
+  - **10 is 4.73 since 2026-12-07** (6 frames): a punch and a long jump to the side BLJ, whose first landing is on the floor instead of the rim.
+    C-right on 250 is only for the camera.
+  - The old movies are in `archive/castle-movement/` with copies of their states. The 5.27, 5.17 and 4.93 of 10 are
     `10toad.toad_to_mos.*.m64` with `10toad.st` there, since `10.st` there is the Wing Cap movie's; the 33.23 of 12
     plays from the `12.st` already there.
