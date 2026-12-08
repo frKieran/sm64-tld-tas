@@ -33,7 +33,7 @@ into Metal Cap after its first star, and it counts 2.
 | re_bt | Bob-omb Temple re-entry (used 5 times) | `re_bt.bt_reentry.0_93.m64` | 0.93 | 28 | 0.93 | Bob-omb Temple's star exit: hub 0x2A | hub pipe 0x05 → WF (24), the act select |
 | 05 | Bob-omb Temple → The White Abyss | `05.bt_to_wa.7_50.m64` | 7.50 | 225 | 7.50 | a Dream Realm star exit: hub 0x04 | hub door 0x08 → CCM (5), the act select |
 | re_wa | The White Abyss re-entry (used 6 times) | `re_wa.wa_reentry.4_53.m64` | 4.53 | 136 | 4.53 | The White Abyss's star exit: hub 0x4A | hub door 0x08 → CCM (5), the act select |
-| 06 | The White Abyss → Rainbow Road | `06.wa_to_rr.12_77.m64` | 12.77 | 383 | 12.77 | a Dream Realm star exit: hub 0x04 | hub warp 0x0D → hub node 0x0E, then the look-up warp 0xF2 → PSS (27), node 0x0A |
+| 06 | The White Abyss → Rainbow Road | `06.wa_to_rr.12_30.m64` | 12.30 | 369 | 12.30 | a Dream Realm star exit: hub 0x04 | hub warp 0x0D → hub node 0x0E, then the look-up warp 0xF2 → PSS (27), node 0x0A |
 | 07 | Rainbow Road → Vanishcap Ghostly Puzzle | `07.rr_to_vc.30_63.m64` | 30.63 | 919 | 32.00 | Rainbow Road's star exit: hub 0x1E | Dream Realm door 0x00 → VCUTM (18), node 0x0A |
 | 08 | Vanishcap Ghostly Puzzle → Metal Cap Sewers | `08.vc_to_mc.4_60.m64` | 4.60 | 138 | 4.60 | Vanishcap's star exit: Dream Realm 0x90 | Dream Realm door 0x01 → COTMC (28), node 0x0A |
 | 09 | Metal Cap Sewers → Wing Cap Windy Towers | `09.mc_to_wc.4_77.m64` | 4.77 | 143 | 4.77 | a Vanishcap star exit: Dream Realm 0x90, where Metal Cap's exit lands too | Dream Realm door 0x02 → TOTWC (29), node 0x0A |
@@ -152,6 +152,8 @@ of the Bob-omb Temple pipe.
       with C-up and takes 08's backward kick instead of a jump, dive and rollout.
     - **Bob-omb Temple's re-entry is 0.93** (a frame, used 5 times): the dive is pushed through the pipe's lip into the warp, by
       the seam of two inner walls (z 7208) and the outer wall on one quarter step.
+  - **06 is 12.30 since 2026-12-07** (14 frames): the C-up slide climbs the hill at up to about -290, so two jumps slow Mario down
+    instead of three, and he leaves the hill over its side edge, lower, straight into the pipe's fall.
   - The old movies are in `archive/castle-movement/` with copies of their states. The 5.27 and 5.17 of 10 are
     `10toad.toad_to_mos.*.m64` with `10toad.st` there, since `10.st` there is the Wing Cap movie's; the 33.23 of 12
     plays from the `12.st` already there.
