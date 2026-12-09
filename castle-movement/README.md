@@ -25,21 +25,21 @@ into Metal Cap after its first star, and it counts 2.
 |---|---|---|---|---|---|---|---|
 | 00 | Power-on → Playful Palace | `00.poweron_to_pp.5_07.m64` | 5.07 | 152 | 5.38 | power-on; the hub's file-load spawn | hub door 0x02 → BOB (9), the act select |
 | re_pp | Playful Palace re-entry (used 4 times) | `re_pp.pp_reentry.0_73.m64` | 0.73 | 22 | 0.73 | Playful Palace's star exit: hub 0x1A | hub door 0x02 → BOB (9), the act select |
-| 01 | Playful Palace → B1. In the Ghost House | `01.pp_to_b1.7_20.m64` | 7.20 | 216 | 7.20 | a Dream Realm star exit: hub node 0x04, the hub's centre | hub door 0x06 → BITDW (17), node 0x0A |
-| 02 | B1. In the Ghost House → Gelato Beach | `02.b1_to_gb.9_17.m64` | 9.17 | 275 | 9.45 | B1's star exit: BITDW node 0x7B | Exit Course → hub 0x8D, then hub pipe 0x07 → JRB (12), the act select |
+| 01 | Playful Palace → B1. In the Ghost House | `01.pp_to_b1.6_50.m64` | 6.50 | 195 | 6.50 | a Dream Realm star exit: hub node 0x04, the hub's centre | hub door 0x06 → BITDW (17), node 0x0A |
+| 02 | B1. In the Ghost House → Gelato Beach | `02.b1_to_gb.8_17.m64` | 8.17 | 245 | 8.45 | B1's star exit: BITDW node 0x7B | Exit Course → hub 0x8D, then hub pipe 0x07 → JRB (12), the act select |
 | re_gb | Gelato Beach re-entry (used 6 times) | `re_gb.gb_reentry.0_63.m64` | 0.63 | 19 | 0.63 | Gelato Beach's star exit: hub 0x3A | hub pipe 0x07 → JRB (12), the act select |
-| 03 | Gelato Beach → Tick Tock Chaos | `03.gb_to_ttc.6_67.m64` | 6.67 | 200 | 6.67 | a Dream Realm star exit: hub 0x04 | hub pipe 0x88 → RR (15), node 0x0A |
+| 03 | Gelato Beach → Tick Tock Chaos | `03.gb_to_ttc.6_10.m64` | 6.10 | 183 | 6.10 | a Dream Realm star exit: hub 0x04 | hub pipe 0x88 → RR (15), node 0x0A |
 | 04 | Tick Tock Chaos → Bob-omb Temple | `04.ttc_to_bt.3_30.m64` | 3.30 | 99 | 3.30 | Tick Tock Chaos's star exit: hub 0x6A | hub pipe 0x05 → WF (24), the act select |
 | re_bt | Bob-omb Temple re-entry (used 5 times) | `re_bt.bt_reentry.0_93.m64` | 0.93 | 28 | 0.93 | Bob-omb Temple's star exit: hub 0x2A | hub pipe 0x05 → WF (24), the act select |
-| 05 | Bob-omb Temple → The White Abyss | `05.bt_to_wa.7_40.m64` | 7.40 | 222 | 7.40 | a Dream Realm star exit: hub 0x04 | hub door 0x08 → CCM (5), the act select |
+| 05 | Bob-omb Temple → The White Abyss | `05.bt_to_wa.6_80.m64` | 6.80 | 204 | 6.80 | a Dream Realm star exit: hub 0x04 | hub door 0x08 → CCM (5), the act select |
 | re_wa | The White Abyss re-entry (used 6 times) | `re_wa.wa_reentry.4_53.m64` | 4.53 | 136 | 4.53 | The White Abyss's star exit: hub 0x4A | hub door 0x08 → CCM (5), the act select |
-| 06 | The White Abyss → Rainbow Road | `06.wa_to_rr.12_17.m64` | 12.17 | 365 | 12.17 | a Dream Realm star exit: hub 0x04 | hub warp 0x0D → hub node 0x0E, then the look-up warp 0xF2 → PSS (27), node 0x0A |
-| 07 | Rainbow Road → Vanishcap Ghostly Puzzle | `07.rr_to_vc.28_70.m64` | 28.70 | 861 | 30.07 | Rainbow Road's star exit: hub 0x1E | Dream Realm door 0x00 → VCUTM (18), node 0x0A |
+| 06 | The White Abyss → Rainbow Road | `06.wa_to_rr.11_83.m64` | 11.83 | 355 | 11.83 | a Dream Realm star exit: hub 0x04 | hub warp 0x0D → hub node 0x0E, then the look-up warp 0xF2 → PSS (27), node 0x0A |
+| 07 | Rainbow Road → Vanishcap Ghostly Puzzle | `07.rr_to_vc.28_10.m64` | 28.10 | 843 | 29.47 | Rainbow Road's star exit: hub 0x1E | Dream Realm door 0x00 → VCUTM (18), node 0x0A |
 | 08 | Vanishcap Ghostly Puzzle → Metal Cap Sewers | `08.vc_to_mc.4_60.m64` | 4.60 | 138 | 4.60 | Vanishcap's star exit: Dream Realm 0x90 | Dream Realm door 0x01 → COTMC (28), node 0x0A |
 | 09 | Metal Cap Sewers → Wing Cap Windy Towers | `09.mc_to_wc.4_77.m64` | 4.77 | 143 | 4.77 | a Vanishcap star exit: Dream Realm 0x90, where Metal Cap's exit lands too | Dream Realm door 0x02 → TOTWC (29), node 0x0A |
 | 10 | The Dream Realm Toad → Mountain of Serenity | `10.toad_to_mos.4_73.m64` | 4.73 | 142 | 4.73 | the Toad star's no-exit dance | Dream Realm pipe 0x03 → TTM (36), node 0x0A |
 | 11 | B2. Into the Mountain Temple - Battle → B3. The Nightmare Realm | `11.b2battle_to_b3.19_23.m64` | 19.23 | 577 | 19.67 | B2's star exit: Mountain of Serenity 0x0E | level 6 door 0x0E → BITS (21), node 0x0A |
-| 12 | B3. The Nightmare Realm → Goombas Lair | `12.b3_to_gl.30_67.m64` | 30.67 | 920 | 31.88 | the B3 stage with Exit Course under way | courtyard pipe 0x02 → SA (20), node 0x0A |
+| 12 | B3. The Nightmare Realm → Goombas Lair | `12.b3_to_gl.30_07.m64` | 30.07 | 902 | 31.28 | the B3 stage with Exit Course under way | courtyard pipe 0x02 → SA (20), node 0x0A |
 | 13 | Goombas Lair → Cyberwave Trial | `13.gl_to_cwt.5_37.m64` | 5.37 | 161 | 5.37 | Goombas Lair's star exit: courtyard 0x1C | courtyard fading warp 0x45 → SSL (8), node 0x0A |
 | 14 | Cyberwave Trial → B3. The Nightmare Realm - Battle | `14.cwt_to_b3battle.19_67.m64` | 19.67 | 590 | 20.28 | Cyberwave Trial's star exit: courtyard 0x1C | level 6 fading warp 0x45 → BOWSER_3 (34), node 0x0A |
 
