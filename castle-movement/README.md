@@ -66,7 +66,8 @@ of the Bob-omb Temple pipe.
   Vanishcap star exit, which lands on the same Dream Realm node 0x90 as Wing Cap's. Its time runs to the star dance,
   so a Wing Cap exit goes straight into the Toad star.
 - **Movement 10 is that file's tail:** from the first frame of the no-exit dance, where the star's time stops, to the
-  pipe, with Kieran's exit (frames 124 to 282 of this movie). Its rerecords are counted on the Toad row.
+  pipe, with Kieran's exit (frames 124 to 282 of this movie). The Toad
+  file itself ends where this movement begins since 2026-12-13. Its rerecords are counted on the Toad row.
 - **The first movement 10 was replaced:** ChouxZi3's Wing Cap → Mountain of Serenity is now in
   `archive/castle-movement/`. Up to the star it was the same run as the Toad file, and its exit was 9 frames slower.
 - **The three re-entries are Kieran's, all optimised.** Bob-omb Temple's straight line was checked against every
