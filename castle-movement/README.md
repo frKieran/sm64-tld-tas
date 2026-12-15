@@ -41,7 +41,7 @@ into Metal Cap after its first star, and it counts 2.
 | 11 | B2. Into the Mountain Temple - Battle → B3. The Nightmare Realm | `11.b2battle_to_b3.19_23.m64` | 19.23 | 577 | 19.67 | B2's star exit: Mountain of Serenity 0x0E | level 6 door 0x0E → BITS (21), node 0x0A |
 | 12 | B3. The Nightmare Realm → Goombas Lair | `12.b3_to_gl.30_03.m64` | 30.03 | 901 | 31.25 | the B3 stage with Exit Course under way | courtyard pipe 0x02 → SA (20), node 0x0A |
 | 13 | Goombas Lair → Cyberwave Trial | `13.gl_to_cwt.4_13.m64` | 4.13 | 124 | 4.13 | Goombas Lair's star exit: courtyard 0x1C | courtyard fading warp 0x45 → SSL (8), node 0x0A |
-| 14 | Cyberwave Trial → B3. The Nightmare Realm - Battle | `14.cwt_to_b3battle.18_47.m64` | 18.47 | 554 | 19.62 | Cyberwave Trial's star exit: courtyard 0x1C | level 6 fading warp 0x45 → BOWSER_3 (34), node 0x0A |
+| 14 | Cyberwave Trial → B3. The Nightmare Realm - Battle | `14.cwt_to_b3battle.17_80.m64` | 17.80 | 534 | 18.95 | Cyberwave Trial's star exit: courtyard 0x1C | level 6 fading warp 0x45 → BOWSER_3 (34), node 0x0A |
 
 An unfinished variant of 04 is in `wip/`: `wip/castle04.ttc_to_bt.1.m64` with `wip/castle04.st`, which ends short
 of the Bob-omb Temple pipe.
@@ -99,22 +99,25 @@ of the Bob-omb Temple pipe.
     frame 998 instead of 1000. The 33.30 is in `archive/castle-movement/`, with a copy of `12.st` beside it.
 - **14 enters the B3 battle through level 6's fading warp**, not the B3 stage's pipe, which `bowser-levels/`'s battle
   state comes from.
-- **14 is 18.47 since 2026-12-15, by Save & Quit (Kieran's route; -36 frames and -40 VIs on the 19.67).**
-  - The save menu after Cyberwave Trial's star ends on Save & Quit, and the file loads again at the hub's file-load spawn.
-  - From there his line takes the valley to the Playful Palace platform's east face, where a BLJ of eight presses
-    reaches -270. The landing frames slide off the platform's corner onto the slope instead of flying off it, and a U-turn
-    and the hub walk lead to the key door on 547.
-  - Level 6 is the 19.67's, frame for frame, 36 frames sooner.
+- **14 is 17.80 since 2026-12-15, by Save & Quit: -56 frames and -80 VIs on the 19.67.**
+  - The route is Kieran's: the save menu after Cyberwave Trial's star ends on Save & Quit, and the file loads again at
+    the hub's file-load spawn.
+  - The 17.80 is ChouxZi3's line from the file load, with his faster BLJ spot, to the key door on 527.
+  - Level 6 is the 19.67's, frame for frame, 56 frames sooner.
+  - The movie he sent ran one input past the standard boundary (777); it is cut to 776, the last frame before the B3
+    battle loads.
+  - **The 18.47 before it** was Kieran's own line, 20 frames and 40 VIs slower: the valley to the Playful Palace
+    platform's east face, a BLJ of eight presses to -270 whose landing frames slide off the platform's corner onto the
+    slope instead of flying off it, a U-turn and the hub walk to the key door on 547. It is in `archive/castle-movement/`.
   - **It skips the 50-star text box.** The 19.67 plays it on frames 146-200 (55 frames, 110 VIs), before its first
     controllable frame. Loading the file sets the dialog's star count to the stars Mario has (`mario.c:1889`), so no
-    later save menu shows it either. The 36 frames and 40 VIs include it: from the save menu's confirm (frame 143) to the
-    warp it is 612 frames and 1293 VIs against 648 and 1333, so without the box the Save & Quit route would be 19 frames
-    and 70 VIs slower.
+    later save menu shows it either. The savings include it: from the save menu's confirm (frame 143) to the warp, the
+    17.80 takes 592 frames and 1253 VIs against the 19.67's 648 and 1333.
   - **How it is timed:** Mario gets no control in the courtyard on this route, so the time runs from frame 201, the
     19.67's first controllable frame, and the real time from the 19.67's VI on that frame (442). Both columns then
     change by the true difference from the same state. By the rule's own start, the hub's load frame (232), it would
-    read 17.43.
-  - The 19.67 is in `archive/castle-movement/`, beside the `14.st` it plays from.
+    read 16.77.
+  - The 19.67 and the 18.47 are in `archive/castle-movement/`, beside the `14.st` they play from.
 - **Seven endings are faster since 2026-12-05** (Kieran's optimisation pass; each movie is the old one up to a few
   frames before its warp, a new ending found on the exact sim and checked in Mupen, and the old fade after the warp,
   so each still ends on its standard boundary; all seven are marked optimised since then, on the sheet and in
