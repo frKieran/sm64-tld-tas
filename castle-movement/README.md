@@ -105,6 +105,11 @@ of the Bob-omb Temple pipe.
     reaches -270. The landing frames slide off the platform's corner onto the slope instead of flying off it, and a U-turn
     and the hub walk lead to the key door on 547.
   - Level 6 is the 19.67's, frame for frame, 36 frames sooner.
+  - **It skips the 50-star text box.** The 19.67 plays it on frames 146-200 (55 frames, 110 VIs), before its first
+    controllable frame. Loading the file sets the dialog's star count to the stars Mario has (`mario.c:1889`), so no
+    later save menu shows it either. The 36 frames and 40 VIs include it: from the save menu's confirm (frame 143) to the
+    warp it is 612 frames and 1293 VIs against 648 and 1333, so without the box the Save & Quit route would be 19 frames
+    and 70 VIs slower.
   - **How it is timed:** Mario gets no control in the courtyard on this route, so the time runs from frame 201, the
     19.67's first controllable frame, and the real time from the 19.67's VI on that frame (442). Both columns then
     change by the true difference from the same state. By the rule's own start, the hub's load frame (232), it would
