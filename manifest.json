@@ -4879,8 +4879,8 @@
   "result": "2026-12-17: the menu pointer's remembered direction cleared (gMenuHoldKeyIndex 2 -> 0, the timer 0), as the run brings it after movement 07's star select; nothing else changed. The 40.53 plays from the copy in archive/cap-levels/standard_state/; archived; 2026-10-29: restated onto the state 1 frame before the level loads (the original after 23 inputs; tld_restate.py): the movie has the original's input 23 in front, every row matched",
   "archive_path": "cap-levels/vc.ghostly_puzzle.st",
   "downloaded_name": "smtld_vc.savestate",
-  "size": 1616905,
-  "sha256": "c44f46f83d7fa3934b59cdb785d7ed122fcb6e6dde57acb49ff43676f0cd6555",
+  "size": 1635860,
+  "sha256": "dd0ef924edf41684d08f09ab375b79acc33ad777c0b1ddbd1a6724b4f796d271",
   "m64_rerecords": null,
   "m64_samples": null,
   "m64_trailing_words": null,
@@ -4892,7 +4892,7 @@
   "identical_to": "",
   "original_path": "archive/cap-levels/vc.ghostly_puzzle.st",
   "rebased": true,
-  "rebased_sha256": "96f0e62d02f7ff58849aa1fa34691d79ec90c824c92debaddbcc30ef0e1e1f61"
+  "rebased_sha256": "c44f46f83d7fa3934b59cdb785d7ed122fcb6e6dde57acb49ff43676f0cd6555"
  },
  {
   "row": 42,
@@ -5777,8 +5777,8 @@
   "result": "2026-12-17: the menu pointer's remembered direction cleared (gMenuHoldKeyIndex 2 -> 0, the timer 0), as the run brings it after movement 12's star select; nothing else changed. The 1:18.13 plays from the copy in archive/miscellaneous/standard_state/; archived; 2026-10-29: restated onto the state 1 frame before the level loads (the original after 14 inputs; tld_restate.py): the movie has the original's input 14 in front, every row matched",
   "archive_path": "miscellaneous/gl.goombas_lair.st",
   "downloaded_name": "smtld_goombas_lair.savestate",
-  "size": 1598438,
-  "sha256": "0b16274b66ad1162f3948d91a5e1d6951fc7125a80295b7f2c92ecf76198ea03",
+  "size": 1612339,
+  "sha256": "1970f8237f7dc305a69661a062f0bf9becd0369b11cc843d74462cafc37178af",
   "m64_rerecords": null,
   "m64_samples": null,
   "m64_trailing_words": null,
@@ -5790,7 +5790,7 @@
   "identical_to": "",
   "original_path": "archive/miscellaneous/gl.goombas_lair.st",
   "rebased": true,
-  "rebased_sha256": "caf75e1d1c9121f536252d9e761f2ba67c052832d3e150577953d3f76db87354"
+  "rebased_sha256": "0b16274b66ad1162f3948d91a5e1d6951fc7125a80295b7f2c92ecf76198ea03"
  },
  {
   "row": 49,
@@ -6422,8 +6422,8 @@
   "result": "2026-12-17: the menu pointer's remembered direction set to what the run brings (gMenuHoldKeyIndex 0 -> 2, gMenuHoldKeyTimer 0 -> 1: the \"No\" of the Mountain of Serenity's prompt); nothing else changed; archived",
   "archive_path": "bowser-levels/b2.mountain_temple.st",
   "downloaded_name": "smtld_b2.st",
-  "size": 1626074,
-  "sha256": "57542ab9fd0b81736dfa1a0f682078108893da52e7f13096bffffaf1a2d892c0",
+  "size": 1658928,
+  "sha256": "6b0847812d204796b5b8dc6b16d8b5e760c5c726d63fdfc0829c34332aaaceca",
   "m64_rerecords": null,
   "m64_samples": null,
   "m64_trailing_words": null,
@@ -6435,7 +6435,7 @@
   "identical_to": "bowser-levels/b2.mountain_temple_battle.st",
   "rebased": true,
   "original_path": "archive/bowser-levels/b2.mountain_temple.st",
-  "rebased_sha256": "a07b6af5fe0d322b367b877b14e4bf2f04deaa66dc161005dcfd16ec9deea89e"
+  "rebased_sha256": "57542ab9fd0b81736dfa1a0f682078108893da52e7f13096bffffaf1a2d892c0"
  },
  {
   "row": 53,
@@ -6680,7 +6680,7 @@
   "archive_path": "bowser-levels/b3.nightmare_realm.st",
   "downloaded_name": "smtld_b3.savestate",
   "size": 1750948,
-  "sha256": "c20dde172b0fc84963a54411727e999e4e45ab7df2d3f0ecd12fbda371dbdcec",
+  "sha256": "cd5958ba03fa4952cc4ea0d14cfa74f3c2c06309a98f337a50b25fbabc5b51a4",
   "m64_rerecords": null,
   "m64_samples": null,
   "m64_trailing_words": null,
@@ -6692,7 +6692,7 @@
   "identical_to": "",
   "original_path": "archive/bowser-levels/b3.nightmare_realm.st",
   "rebased": true,
-  "rebased_sha256": "86584b1b9df1420367761995ab98be9c31c1d42dbf5f84f65331296191b5278c"
+  "rebased_sha256": "c20dde172b0fc84963a54411727e999e4e45ab7df2d3f0ecd12fbda371dbdcec"
  },
  {
   "row": 54,
