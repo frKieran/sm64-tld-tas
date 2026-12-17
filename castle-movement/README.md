@@ -23,7 +23,7 @@ into Metal Cap after its first star, and it counts 2.
 
 | # | Movement | Movie | Time | Frames | Real | Starts from | Ends: exit warp node → level |
 |---|---|---|---|---|---|---|---|
-| 00 | Power-on → Playful Palace | `00.poweron_to_pp.5_07.m64` | 5.07 | 152 | 5.38 | power-on; the hub's file-load spawn | hub door 0x02 → BOB (9), the act select |
+| 00 | Power-on → Playful Palace | `00.poweron_to_pp.4_83.m64` | 4.83 | 145 | 5.15 | power-on; the hub's file-load spawn | hub door 0x02 → BOB (9), the act select |
 | re_pp | Playful Palace re-entry (used 4 times) | `re_pp.pp_reentry.0_73.m64` | 0.73 | 22 | 0.73 | Playful Palace's star exit: hub 0x1A | hub door 0x02 → BOB (9), the act select |
 | 01 | Playful Palace → B1. In the Ghost House | `01.pp_to_b1.6_50.m64` | 6.50 | 195 | 6.50 | a Dream Realm star exit: hub node 0x04, the hub's centre | hub door 0x06 → BITDW (17), node 0x0A |
 | 02 | B1. In the Ghost House → Gelato Beach | `02.b1_to_gb.8_10.m64` | 8.10 | 243 | 8.38 | B1's star exit: BITDW node 0x7B | Exit Course → hub 0x8D, then hub pipe 0x07 → JRB (12), the act select |
@@ -48,6 +48,16 @@ of the Bob-omb Temple pipe.
 
 ## Notes
 
+- **00 is 4.83 since 2026-12-16: -7 frames and -14 VIs on ChouxZi3's 5.07.**
+  - It borrows movement 14's double long jump: a long jump onto the strip between the hub pit's two halves, and a
+    second long jump straight off that landing onto the slope.
+  - Kieran's 4.93 and 4.87 came first; the 4.87 is the one with the double long jump.
+  - The 4.83 keeps the 4.87 through input 208. A strained cliff slide, rollout and jump then walk into the door on 293
+    instead of 294.
+  - Mupen from power-on: control on 148, the door on 293, the warp's trigger on 309: 145 frames and 309 VIs.
+  - Its C-left press on 287 is camera only: with or without it, Mupen logs Mario's position, action and timers the
+    same on all 330 frames.
+  - The 5.07, 4.93 and 4.87 are in `archive/castle-movement/`; all three play from power-on.
 - **01 and 02 come from one movie** with the B1 stage in between. That stage is not the published one; the published
   stage is in `bowser-levels/`.
 - **01, 03, 05 and 06 start from a Dream Realm star exit** (hub node 0x04, the hub's centre), with the save set to that
@@ -99,25 +109,33 @@ of the Bob-omb Temple pipe.
     frame 998 instead of 1000. The 33.30 is in `archive/castle-movement/`, with a copy of `12.st` beside it.
 - **14 enters the B3 battle through level 6's fading warp**, not the B3 stage's pipe, which `bowser-levels/`'s battle
   state comes from.
-- **14 is 17.80 since 2026-12-15, by Save & Quit: -56 frames and -80 VIs on the 19.67.**
+- **14 is 17.23 since 2026-12-16, by Save & Quit: -73 frames and -115 VIs on the 19.67.**
   - The route is Kieran's: the save menu after Cyberwave Trial's star ends on Save & Quit, and the file loads again at
     the hub's file-load spawn.
-  - The 17.80 is ChouxZi3's line from the file load, with his faster BLJ spot, to the key door on 527.
-  - Level 6 is the 19.67's, frame for frame, 56 frames sooner.
-  - The movie he sent ran one input past the standard boundary (777); it is cut to 776, the last frame before the B3
-    battle loads.
-  - **The 18.47 before it** was Kieran's own line, 20 frames and 40 VIs slower: the valley to the Playful Palace
-    platform's east face, a BLJ of eight presses to -270 whose landing frames slide off the platform's corner onto the
-    slope instead of flying off it, a U-turn and the hub walk to the key door on 547. It is in `archive/castle-movement/`.
+  - The 17.23 is Kieran's 17.27 with level 6 a frame sooner. The 17.27 is his line from the file-load spawn: a new
+    spawn fall, two long jumps onto the slope, a dive slide, one double jump over the river pit, and an idle at
+    ChouxZi3's BLJ spot on 410. Then come the BLJ, a straighter long jump, the hub jump on 483, and a decelerating
+    line into the key door on 511.
+  - In level 6 the 17.23's dive grind ends on a freefall land on 626 instead of 627, so the long jump-dive starts a
+    frame sooner. The slide kick and rollout are strained toward the pad to stay in its reach, and TELEPORT_FADE_OUT
+    is on 718 (VI 1544).
+  - **The times before it:**
+    - The 17.27: one frame and two VIs slower.
+    - The 17.80: ChouxZi3's line from the file load, with his faster BLJ spot, to the key door on 527, and the 19.67's
+      level 6.
+    - The 18.47: Kieran's first Save & Quit line. It took the valley to the Playful Palace platform's east face and a
+      BLJ of eight presses to -270, whose landing frames slide off the platform's corner onto the slope. A U-turn and
+      the hub walk led to the key door on 547.
+    - All three are in `archive/castle-movement/`.
   - **It skips the 50-star text box.** The 19.67 plays it on frames 146-200 (55 frames, 110 VIs), before its first
     controllable frame. Loading the file sets the dialog's star count to the stars Mario has (`mario.c:1889`), so no
     later save menu shows it either. The savings include it: from the save menu's confirm (frame 143) to the warp, the
-    17.80 takes 592 frames and 1253 VIs against the 19.67's 648 and 1333.
+    17.23 takes 575 frames and 1218 VIs against the 19.67's 648 and 1333.
   - **How it is timed:** Mario gets no control in the courtyard on this route, so the time runs from frame 201, the
     19.67's first controllable frame, and the real time from the 19.67's VI on that frame (442). Both columns then
     change by the true difference from the same state. By the rule's own start, the hub's load frame (232), it would
-    read 16.77.
-  - The 19.67 and the 18.47 are in `archive/castle-movement/`, beside the `14.st` they play from.
+    read 16.20.
+  - The older movies in `archive/castle-movement/` play from the `14.st` beside them.
 - **Seven endings are faster since 2026-12-05** (Kieran's optimisation pass; each movie is the old one up to a few
   frames before its warp, a new ending found on the exact sim and checked in Mupen, and the old fade after the warp,
   so each still ends on its standard boundary; all seven are marked optimised since then, on the sheet and in
