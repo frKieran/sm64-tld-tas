@@ -1169,7 +1169,7 @@
   "link_id": "L21",
   "original_url": "https://cdn.discordapp.com/attachments/929006480156401754/1058003962504171610/ld_2-5.savestate",
   "original_name": "ld_2-5.savestate",
-  "result": "archived",
+  "result": "2026-12-17: Bob-omb Temple's cannon bit cleared (bit 7 of courseStars[2], both copies of the file in use), as the run's save has it: no movie of the run opens the cannon; nothing else changed, and the movie that plays from it is the same on every frame (Mupen; projects/lostdreams/tld_rng/cannon_states.py in frKieran/sm64); archived",
   "archive_path": "2-bob-omb-temple/bt.cannon_vanishcap.st",
   "downloaded_name": "ld_2-5.savestate",
   "size": 1830499,
@@ -1185,7 +1185,7 @@
   "identical_to": "",
   "original_path": "archive/2-bob-omb-temple/bt.cannon_vanishcap.st",
   "rebased": true,
-  "rebased_sha256": "539a5690a7de6b0c670a59adebc0ec8e20da2f65732e388c50eeaccecd57078a"
+  "rebased_sha256": "f195488dc610716dc84b6d616be6ff2032ea446d2c0205e84b05c0089e97cf56"
  },
  {
   "row": 15,
@@ -8482,10 +8482,10 @@
   "sheet_rerecords": "",
   "original_name": "btreentry",
   "downloaded_name": "re_bt.st",
-  "result": "2026-11-16: the state after 0 inputs of btreentry.m64: the last frame before the movement's first level loads; gzip, every Mupen version",
+  "result": "2026-12-17: Bob-omb Temple's cannon bit cleared (bit 7 of courseStars[2], both copies of the file in use), as the run's save has it: no movie of the run opens the cannon; nothing else changed, and the movie that plays from it is the same on every frame (Mupen; projects/lostdreams/tld_rng/cannon_states.py in frKieran/sm64); 2026-11-16: the state after 0 inputs of btreentry.m64: the last frame before the movement's first level loads; gzip, every Mupen version",
   "archive_path": "castle-movement/re_bt.st",
-  "size": 1912751,
-  "sha256": "5d7dbad6b183c2cbfab88120e2167563fb2417a82bd6ee12c1d1526077d0ccd9",
+  "size": 1838334,
+  "sha256": "401c92b30c1f1d2c90c480f571aa72ef5c7f9fd238d944f4beb236c3888dbe46",
   "m64_rerecords": null,
   "m64_samples": null,
   "m64_trailing_words": null,
