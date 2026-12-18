@@ -6095,9 +6095,9 @@
   "time_in_name": null,
   "sheet_seconds": "38.33",
   "identical_to": "",
-  "original_path": "archive/miscellaneous/ttc.tick_tock_chaos.st",
-  "rebased": true,
-  "rebased_sha256": "9b63cb40433a670550be42b2a820d99bc9add0b39c3cc41a5984a6bfeb08df96"
+  "original_path": null,
+  "rebased": false,
+  "rebased_sha256": null
  },
  {
   "row": 50,
@@ -6145,8 +6145,8 @@
   "result": "2026-12-18: the standard state with the entry seed of the 36.97 written (seed index 17997 of the 65,114 cycle in place of index 17920, seed 44221; nothing else differs): thwomp 17's rise then starts on frame 1027, which the 36.97's BLJ needs. The state it replaces is in archive/miscellaneous/standard_state/ttc_seed_44221/ beside the 38.33. gzip, every Mupen version. Before: archived; 2026-10-29: restated onto the state 1 frame before the level loads (the original after 8 inputs; tld_restate.py): the movie has the original's input 8 in front, every row matched",
   "archive_path": "miscellaneous/ttc.tick_tock_chaos.st",
   "downloaded_name": "smtld_ttc.savestate",
-  "size": 1672570,
-  "sha256": "d5c9b7a8e790377216b03f71cacda700586af8f9ed430497d6dd2901870ddf7d",
+  "size": 1684153,
+  "sha256": "bad80a6f3d1028b41bb1a7b4575969e5e0f03c73ff35b64d5a139de0d9a86e40",
   "m64_rerecords": null,
   "m64_samples": null,
   "m64_trailing_words": null,
@@ -6158,7 +6158,7 @@
   "identical_to": "",
   "original_path": "archive/miscellaneous/ttc.tick_tock_chaos.st",
   "rebased": true,
-  "rebased_sha256": "9b63cb40433a670550be42b2a820d99bc9add0b39c3cc41a5984a6bfeb08df96"
+  "rebased_sha256": "d5c9b7a8e790377216b03f71cacda700586af8f9ed430497d6dd2901870ddf7d"
  },
  {
   "row": 52,
