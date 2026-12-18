@@ -1854,11 +1854,11 @@
   "link_id": "L30",
   "original_url": "https://cdn.discordapp.com/attachments/929006480156401754/1059020438283485265/smtld_3-3.3160.m64",
   "original_name": "smtld_3-3.3160.m64",
-  "result": "archived 2026-12-13: 1105 inputs instead of 1106: every movie of the repo ends on the last frame before the level its exit loads.",
+  "result": "2026-12-17: the stick of input 301 changed from (91, 127) to (-125, -128), nothing else: the dive slide's first frame turns the slide speed by the stick's angle to the slide yaw the level was entered with, and the run brings 32768 there (after Climb up the Tower), not the 1667 the old state held. The new stick is as far from 32768 as the old one was from 1667, with the same magnitude, so every row of Mario is the same and the time is the same (Mupen; projects/lostdreams/tld_rng/slideyaw.py in frKieran/sm64); archived 2026-12-13: 1105 inputs instead of 1106: every movie of the repo ends on the last frame before the level its exit loads.",
   "archive_path": "3-gelato-beach/gb.wiggler.31_60.m64",
   "downloaded_name": "smtld_3-3.3160.m64",
   "size": 5444,
-  "sha256": "1845c7ec713df37fd93bb3d6043dde6dc1e12e611ea96cc6385d3e3dc013a7af",
+  "sha256": "291046acb177412a2bb064f5b2b700919af9ecbbec258d50109a8853f235e51b",
   "m64_rerecords": 1113,
   "m64_samples": 1105,
   "m64_trailing_words": 390,
@@ -1891,7 +1891,7 @@
   "link_id": "L31",
   "original_url": "https://cdn.discordapp.com/attachments/929006480156401754/1059020438568718426/smtld_3-3.savestate",
   "original_name": "smtld_3-3.savestate",
-  "result": "archived",
+  "result": "2026-12-17: Mario's slide yaw set to what the run brings (m->slideYaw 1667 -> 32768); nothing else changed; archived",
   "archive_path": "3-gelato-beach/gb.wiggler.st",
   "downloaded_name": "smtld_3-3.savestate",
   "size": 1785425,
@@ -1907,7 +1907,7 @@
   "identical_to": "",
   "original_path": "archive/3-gelato-beach/gb.wiggler.st",
   "rebased": true,
-  "rebased_sha256": "3a58a360773c9d1958e70b5a26d363c946097498a2b3cf33fd68f115cdfa155f"
+  "rebased_sha256": "b1d12f36c03c810347119da30b842ae7a6699b80239d22b9deb2be69a3cb674f"
  },
  {
   "row": 22,
