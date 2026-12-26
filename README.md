@@ -16,4 +16,6 @@ Input files (`.m64`) and savestates (`.st`) for the individual-star TASes of **S
   - `bowser-levels/b1.ghost_house` ends on the frame before the star exit puts Mario back at node 0x7B (the same level).
   - `bowser-levels/b3.nightmare_realm.st` sets its own random seed: the run needs seed 2 on the first frame after the
     load, so the state carries a one-time patch in unused low RAM that writes it there and then removes its call.
+- **A movie that needs a Lua script:** `2-bob-omb-temple/bt.high_room_100c.110_90.m64` is made on 44 RNG seed writes. Start
+  `bt.high_room_100c.110_90.seeds.lua` (beside it) in Mupen's Lua window, then play the movie from its state.
 - **Castle movement:** `castle-movement/` holds the movements between levels (star exit to the next level's warp), on the same boundaries as the course folders, so they append to the course movies; its README lists each one's start, exit warp node, destination and time. The sheet's "Castle Movement" tab links them.
