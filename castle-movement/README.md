@@ -23,7 +23,7 @@ into Metal Cap after its first star, and it counts 2.
 
 | # | Movement | Movie | Time | Frames | Real | Starts from | Ends: exit warp node → level |
 |---|---|---|---|---|---|---|---|
-| 00 | Power-on → Playful Palace | `00.poweron_to_pp.4_83.m64` | 4.83 | 145 | 5.15 | power-on; the hub's file-load spawn | hub door 0x02 → BOB (9), the act select |
+| 00 | Power-on → Playful Palace | `00.poweron_to_pp.4_70.m64` | 4.70 | 141 | 5.02 | power-on; the hub's file-load spawn | hub door 0x02 → BOB (9), the act select |
 | re_pp | Playful Palace re-entry (used 4 times) | `re_pp.pp_reentry.0_73.m64` | 0.73 | 22 | 0.73 | Playful Palace's star exit: hub 0x1A | hub door 0x02 → BOB (9), the act select |
 | 01 | Playful Palace → B1. In the Ghost House | `01.pp_to_b1.6_50.m64` | 6.50 | 195 | 6.50 | a Dream Realm star exit: hub node 0x04, the hub's centre | hub door 0x06 → BITDW (17), node 0x0A |
 | 02 | B1. In the Ghost House → Gelato Beach | `02.b1_to_gb.8_10.m64` | 8.10 | 243 | 8.38 | B1's star exit: BITDW node 0x7B | Exit Course → hub 0x8D, then hub pipe 0x07 → JRB (12), the act select |
@@ -48,7 +48,12 @@ of the Bob-omb Temple pipe.
 
 ## Notes
 
-- **00 is 4.83 since 2026-12-16: -7 frames and -14 VIs on ChouxZi3's 5.07.**
+- **00 is 4.70 since 2026-12-26: Hugex's -4 frames and -8 VIs on the 4.83.**
+  - Three saves of 1, 2 and 1 frames. The inputs are the 4.83's up to frame 150.
+  - Mupen from power-on: control on 148, the door on 289, the warp's trigger on 305: 141 frames and 301 VIs. Playful
+    Palace loads on 327, one frame after the movie's last.
+  - The 4.83 is in `archive/castle-movement/`.
+- **00 was 4.83 from 2026-12-16: -7 frames and -14 VIs on ChouxZi3's 5.07.**
   - It borrows movement 14's double long jump: a long jump onto the strip between the hub pit's two halves, and a
     second long jump straight off that landing onto the slope.
   - Kieran's 4.93 and 4.87 came first; the 4.87 is the one with the double long jump.
