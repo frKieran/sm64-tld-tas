@@ -41,7 +41,7 @@ into Metal Cap after its first star, and it counts 2.
 | 11 | B2. Into the Mountain Temple - Battle → B3. The Nightmare Realm | `11.b2battle_to_b3.19_23.m64` | 19.23 | 577 | 19.67 | B2's star exit: Mountain of Serenity 0x0E | level 6 door 0x0E → BITS (21), node 0x0A |
 | 12 | B3. The Nightmare Realm → Goombas Lair | `12.b3_to_gl.30_03.m64` | 30.03 | 901 | 31.25 | the B3 stage with Exit Course under way | courtyard pipe 0x02 → SA (20), node 0x0A |
 | 13 | Goombas Lair → Cyberwave Trial | `13.gl_to_cwt.4_13.m64` | 4.13 | 124 | 4.13 | Goombas Lair's star exit: courtyard 0x1C | courtyard fading warp 0x45 → SSL (8), node 0x0A |
-| 14 | Cyberwave Trial → B3. The Nightmare Realm - Battle | `14.cwt_to_b3battle.17_23.m64` | 17.23 | 517 | 18.37 | Cyberwave Trial's star exit: courtyard 0x1C | level 6 fading warp 0x45 → BOWSER_3 (34), node 0x0A |
+| 14 | Cyberwave Trial → B3. The Nightmare Realm - Battle | `14.cwt_to_b3battle.17_00.m64` | 17.00 | 510 | 18.13 | Cyberwave Trial's star exit: courtyard 0x1C | level 6 fading warp 0x45 → BOWSER_3 (34), node 0x0A |
 
 An unfinished variant of 04 is in `wip/`: `wip/castle04.ttc_to_bt.1.m64` with `wip/castle04.st`, which ends short
 of the Bob-omb Temple pipe.
@@ -114,32 +114,42 @@ of the Bob-omb Temple pipe.
     frame 998 instead of 1000. The 33.30 is in `archive/castle-movement/`, with a copy of `12.st` beside it.
 - **14 enters the B3 battle through level 6's fading warp**, not the B3 stage's pipe, which `bowser-levels/`'s battle
   state comes from.
-- **14 is 17.23 since 2026-12-16, by Save & Quit: -73 frames and -115 VIs on the 19.67.**
+- **14 is 17.00 since 2026-12-29, by Save & Quit: -80 frames and -129 VIs on the 19.67.**
   - The route is Kieran's: the save menu after Cyberwave Trial's star ends on Save & Quit, and the file loads again at
     the hub's file-load spawn.
+  - The 17.00 is Hugex's timesaves on the 17.23, 7 frames and 14 VIs. The double jump after the jump kick comes a
+    frame sooner, and Mario idles at ChouxZi3's BLJ spot on 408 instead of 410. The escape's landing then takes three
+    presses instead of two, so Mario walks off at -807 instead of -557. He jumps on 482 and reaches the key door on 504
+    instead of 511. Level 6 is the 17.23's, and TELEPORT_FADE_OUT is on 711 (VI 1530).
+  - **The jump on 482 keeps its y speed through its landing.** It lands on its first quarter step inside a post at the
+    walkway's edge (x 1768-1824, z 1664-1752). The post's faces are each in the collision twice, so the landing step's
+    wall checks find 6 walls. The Lost Dreams keeps no 4-wall cap, and with 5 or more walls the step does not move
+    Mario out. On the next frame the wall push loses its x part the same way and moves him only along z, 59 units,
+    to 34 units past the walkway's edge. The floor under him there is 922 units lower, so the jump land turns into
+    freefall before the code that zeroes the y speed runs, and Mario falls at -85 from the start.
   - The 17.23 is Kieran's 17.27 with level 6 a frame sooner. The 17.27 is his line from the file-load spawn: a new
     spawn fall, two long jumps onto the slope, a dive slide, one double jump over the river pit, and an idle at
     ChouxZi3's BLJ spot on 410. Then come the BLJ, a straighter long jump, the hub jump on 483, and a decelerating
     line into the key door on 511.
-  - In level 6 the 17.23's dive grind ends on a freefall land on 626 instead of 627, so the long jump-dive starts a
-    frame sooner. The slide kick and rollout are strained toward the pad to stay in its reach, and TELEPORT_FADE_OUT
-    is on 718 (VI 1544).
+  - In level 6 the dive grind ends on a freefall land on 626 instead of 627 (since the 17.23), so the long jump-dive
+    starts a frame sooner. The slide kick and rollout are strained toward the pad to stay in its reach.
   - **The times before it:**
-    - The 17.27: one frame and two VIs slower.
+    - The 17.23: 7 frames and 14 VIs slower.
+    - The 17.27: 8 frames and 16 VIs slower.
     - The 17.80: ChouxZi3's line from the file load, with his faster BLJ spot, to the key door on 527, and the 19.67's
       level 6.
     - The 18.47: Kieran's first Save & Quit line. It took the valley to the Playful Palace platform's east face and a
       BLJ of eight presses to -270, whose landing frames slide off the platform's corner onto the slope. A U-turn and
       the hub walk led to the key door on 547.
-    - All three are in `archive/castle-movement/`.
+    - All four are in `archive/castle-movement/`.
   - **It skips the 50-star text box.** The 19.67 plays it on frames 146-200 (55 frames, 110 VIs), before its first
     controllable frame. Loading the file sets the dialog's star count to the stars Mario has (`mario.c:1889`), so no
     later save menu shows it either. The savings include it: from the save menu's confirm (frame 143) to the warp, the
-    17.23 takes 575 frames and 1218 VIs against the 19.67's 648 and 1333.
+    17.00 takes 568 frames and 1204 VIs against the 19.67's 648 and 1333.
   - **How it is timed:** Mario gets no control in the courtyard on this route, so the time runs from frame 201, the
     19.67's first controllable frame, and the real time from the 19.67's VI on that frame (442). Both columns then
     change by the true difference from the same state. By the rule's own start, the hub's load frame (232), it would
-    read 16.20.
+    read 15.97.
   - The older movies in `archive/castle-movement/` play from the `14.st` beside them.
 - **Seven endings are faster since 2026-12-05** (Kieran's optimisation pass; each movie is the old one up to a few
   frames before its warp, a new ending found on the exact sim and checked in Mupen, and the old fade after the warp,
