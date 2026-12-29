@@ -28,12 +28,12 @@ into Metal Cap after its first star, and it counts 2.
 | 01 | Playful Palace → B1. In the Ghost House | `01.pp_to_b1.6_50.m64` | 6.50 | 195 | 6.50 | a Dream Realm star exit: hub node 0x04, the hub's centre | hub door 0x06 → BITDW (17), node 0x0A |
 | 02 | B1. In the Ghost House → Gelato Beach | `02.b1_to_gb.8_10.m64` | 8.10 | 243 | 8.38 | B1's star exit: BITDW node 0x7B | Exit Course → hub 0x8D, then hub pipe 0x07 → JRB (12), the act select |
 | re_gb | Gelato Beach re-entry (used 6 times) | `re_gb.gb_reentry.0_63.m64` | 0.63 | 19 | 0.63 | Gelato Beach's star exit: hub 0x3A | hub pipe 0x07 → JRB (12), the act select |
-| 03 | Gelato Beach → Tick Tock Chaos | `03.gb_to_ttc.6_10.m64` | 6.10 | 183 | 6.10 | a Dream Realm star exit: hub 0x04 | hub pipe 0x88 → RR (15), node 0x0A |
+| 03 | Gelato Beach → Tick Tock Chaos | `03.gb_to_ttc.5_97.m64` | 5.97 | 179 | 5.97 | a Dream Realm star exit: hub 0x04 | hub pipe 0x88 → RR (15), node 0x0A |
 | 04 | Tick Tock Chaos → Bob-omb Temple | `04.ttc_to_bt.3_20.m64` | 3.20 | 96 | 3.20 | Tick Tock Chaos's star exit: hub 0x6A | hub pipe 0x05 → WF (24), the act select |
 | re_bt | Bob-omb Temple re-entry (used 5 times) | `re_bt.bt_reentry.0_93.m64` | 0.93 | 28 | 0.93 | Bob-omb Temple's star exit: hub 0x2A | hub pipe 0x05 → WF (24), the act select |
 | 05 | Bob-omb Temple → The White Abyss | `05.bt_to_wa.6_80.m64` | 6.80 | 204 | 6.80 | a Dream Realm star exit: hub 0x04 | hub door 0x08 → CCM (5), the act select |
 | re_wa | The White Abyss re-entry (used 6 times) | `re_wa.wa_reentry.4_53.m64` | 4.53 | 136 | 4.53 | The White Abyss's star exit: hub 0x4A | hub door 0x08 → CCM (5), the act select |
-| 06 | The White Abyss → Rainbow Road | `06.wa_to_rr.11_83.m64` | 11.83 | 355 | 11.83 | a Dream Realm star exit: hub 0x04 | hub warp 0x0D → hub node 0x0E, then the look-up warp 0xF2 → PSS (27), node 0x0A |
+| 06 | The White Abyss → Rainbow Road | `06.wa_to_rr.11_80.m64` | 11.80 | 354 | 11.80 | a Dream Realm star exit: hub 0x04 | hub warp 0x0D → hub node 0x0E, then the look-up warp 0xF2 → PSS (27), node 0x0A |
 | 07 | Rainbow Road → Vanishcap Ghostly Puzzle | `07.rr_to_vc.28_07.m64` | 28.07 | 842 | 29.43 | Rainbow Road's star exit: hub 0x1E | Dream Realm door 0x00 → VCUTM (18), node 0x0A |
 | 08 | Vanishcap Ghostly Puzzle → Metal Cap Sewers | `08.vc_to_mc.4_60.m64` | 4.60 | 138 | 4.60 | Vanishcap's star exit: Dream Realm 0x90 | Dream Realm door 0x01 → COTMC (28), node 0x0A |
 | 09 | Metal Cap Sewers → Wing Cap Windy Towers | `09.mc_to_wc.4_77.m64` | 4.77 | 143 | 4.77 | a Vanishcap star exit: Dream Realm 0x90, where Metal Cap's exit lands too | Dream Realm door 0x02 → TOTWC (29), node 0x0A |
@@ -41,7 +41,7 @@ into Metal Cap after its first star, and it counts 2.
 | 11 | B2. Into the Mountain Temple - Battle → B3. The Nightmare Realm | `11.b2battle_to_b3.19_23.m64` | 19.23 | 577 | 19.67 | B2's star exit: Mountain of Serenity 0x0E | level 6 door 0x0E → BITS (21), node 0x0A |
 | 12 | B3. The Nightmare Realm → Goombas Lair | `12.b3_to_gl.30_03.m64` | 30.03 | 901 | 31.25 | the B3 stage with Exit Course under way | courtyard pipe 0x02 → SA (20), node 0x0A |
 | 13 | Goombas Lair → Cyberwave Trial | `13.gl_to_cwt.4_13.m64` | 4.13 | 124 | 4.13 | Goombas Lair's star exit: courtyard 0x1C | courtyard fading warp 0x45 → SSL (8), node 0x0A |
-| 14 | Cyberwave Trial → B3. The Nightmare Realm - Battle | `14.cwt_to_b3battle.17_00.m64` | 17.00 | 510 | 18.13 | Cyberwave Trial's star exit: courtyard 0x1C | level 6 fading warp 0x45 → BOWSER_3 (34), node 0x0A |
+| 14 | Cyberwave Trial → B3. The Nightmare Realm - Battle | `14.cwt_to_b3battle.16_73.m64` | 16.73 | 502 | 17.87 | Cyberwave Trial's star exit: courtyard 0x1C | level 6 fading warp 0x45 → BOWSER_3 (34), node 0x0A |
 
 An unfinished variant of 04 is in `wip/`: `wip/castle04.ttc_to_bt.1.m64` with `wip/castle04.st`, which ends short
 of the Bob-omb Temple pipe.
@@ -114,14 +114,19 @@ of the Bob-omb Temple pipe.
     frame 998 instead of 1000. The 33.30 is in `archive/castle-movement/`, with a copy of `12.st` beside it.
 - **14 enters the B3 battle through level 6's fading warp**, not the B3 stage's pipe, which `bowser-levels/`'s battle
   state comes from.
-- **14 is 17.00 since 2026-12-29, by Save & Quit: -80 frames and -129 VIs on the 19.67.**
+- **14 is 16.73 since 2026-12-29, by Save & Quit: -88 frames and -145 VIs on the 19.67.**
   - The route is Kieran's: the save menu after Cyberwave Trial's star ends on Save & Quit, and the file loads again at
     the hub's file-load spawn.
+  - The 16.73 is Hugex's too, 8 frames and 16 VIs on his 17.00, whose inputs it keeps up to 391. At the same BLJ spot the
+    pinned presses start on 418 instead of 428, so the escape long jump leaves on 438 at -343 (444 at -265) and the
+    presses on its landing end at -479. Mario walks off the walkway on 468 and falls all the way down to the key door's
+    floor, with no jump on 482. He lands on 491 and reaches the key door on 496 instead of 504. Level 6 is unchanged,
+    and TELEPORT_FADE_OUT is on 703.
   - The 17.00 is Hugex's timesaves on the 17.23, 7 frames and 14 VIs. The double jump after the jump kick comes a
     frame sooner, and Mario idles at ChouxZi3's BLJ spot on 408 instead of 410. The escape's landing then takes three
     presses instead of two, so Mario walks off at -807 instead of -557. He jumps on 482 and reaches the key door on 504
     instead of 511. Level 6 is the 17.23's, and TELEPORT_FADE_OUT is on 711 (VI 1530).
-  - **The jump on 482 keeps its y speed through its landing.** It lands on its first quarter step inside a post at the
+  - **The 17.00's jump on 482 keeps its y speed through its landing.** It lands on its first quarter step inside a post at the
     walkway's edge (x 1768-1824, z 1664-1752). The post's faces are each in the collision twice, so the landing step's
     wall checks find 6 walls. The Lost Dreams keeps no 4-wall cap, and with 5 or more walls the step does not move
     Mario out. On the next frame the wall push loses its x part the same way and moves him only along z, 59 units,
@@ -134,18 +139,19 @@ of the Bob-omb Temple pipe.
   - In level 6 the dive grind ends on a freefall land on 626 instead of 627 (since the 17.23), so the long jump-dive
     starts a frame sooner. The slide kick and rollout are strained toward the pad to stay in its reach.
   - **The times before it:**
-    - The 17.23: 7 frames and 14 VIs slower.
-    - The 17.27: 8 frames and 16 VIs slower.
+    - The 17.00: 8 frames and 16 VIs slower.
+    - The 17.23: 15 frames and 30 VIs slower.
+    - The 17.27: 16 frames and 32 VIs slower.
     - The 17.80: ChouxZi3's line from the file load, with his faster BLJ spot, to the key door on 527, and the 19.67's
       level 6.
     - The 18.47: Kieran's first Save & Quit line. It took the valley to the Playful Palace platform's east face and a
       BLJ of eight presses to -270, whose landing frames slide off the platform's corner onto the slope. A U-turn and
       the hub walk led to the key door on 547.
-    - All four are in `archive/castle-movement/`.
+    - All five are in `archive/castle-movement/`.
   - **It skips the 50-star text box.** The 19.67 plays it on frames 146-200 (55 frames, 110 VIs), before its first
     controllable frame. Loading the file sets the dialog's star count to the stars Mario has (`mario.c:1889`), so no
     later save menu shows it either. The savings include it: from the save menu's confirm (frame 143) to the warp, the
-    17.00 takes 568 frames and 1204 VIs against the 19.67's 648 and 1333.
+    16.73 takes 560 frames and 1188 VIs against the 19.67's 648 and 1333.
   - **How it is timed:** Mario gets no control in the courtyard on this route, so the time runs from frame 201, the
     19.67's first controllable frame, and the real time from the 19.67's VI on that frame (442). Both columns then
     change by the true difference from the same state. By the rule's own start, the hub's load frame (232), it would
@@ -216,3 +222,8 @@ of the Bob-omb Temple pipe.
   - The old movies are in `archive/castle-movement/` with copies of their states. The 5.27, 5.17 and 4.93 of 10 are
     `10toad.toad_to_mos.*.m64` with `10toad.st` there, since `10.st` there is the Wing Cap movie's; the 33.23 of 12
     plays from the `12.st` already there.
+- **03 is 5.97 and 06 is 11.80 since 2026-12-29, Hugex's.** Both keep the movie before them up to the last hyperspeed walk.
+  - 03 (-4 frames): he jump kicks off the slope straight into the pipe's warp on 327, at -720, instead of a crouch and a backflip onto the lid.
+    The warp takes Mario on 329 instead of 333.
+  - 06 (-1): the walk over the hill leaves its edge a frame sooner, on 364, so the pipe takes him on 374 instead of 375.
+  - The 6.10 and the 11.83 are in `archive/castle-movement/`.
