@@ -40,7 +40,7 @@ into Metal Cap after its first star, and it counts 2.
 | 10 | The Dream Realm Toad → Mountain of Serenity | `10.toad_to_mos.4_73.m64` | 4.73 | 142 | 4.73 | the Toad star's no-exit dance | Dream Realm pipe 0x03 → TTM (36), node 0x0A |
 | 11 | B2. Into the Mountain Temple - Battle → B3. The Nightmare Realm | `11.b2battle_to_b3.19_23.m64` | 19.23 | 577 | 19.67 | B2's star exit: Mountain of Serenity 0x0E | level 6 door 0x0E → BITS (21), node 0x0A |
 | 12 | B3. The Nightmare Realm → Goombas Lair | `12.b3_to_gl.30_03.m64` | 30.03 | 901 | 31.25 | the B3 stage with Exit Course under way | courtyard pipe 0x02 → SA (20), node 0x0A |
-| 13 | Goombas Lair → Cyberwave Trial | `13.gl_to_cwt.4_13.m64` | 4.13 | 124 | 4.13 | Goombas Lair's star exit: courtyard 0x1C | courtyard fading warp 0x45 → SSL (8), node 0x0A |
+| 13 | Goombas Lair → Cyberwave Trial | `13.gl_to_cwt.4_10.m64` | 4.10 | 123 | 4.10 | Goombas Lair's star exit: courtyard 0x1C | courtyard fading warp 0x45 → SSL (8), node 0x0A |
 | 14 | Cyberwave Trial → B3. The Nightmare Realm - Battle | `14.cwt_to_b3battle.16_73.m64` | 16.73 | 502 | 17.87 | Cyberwave Trial's star exit: courtyard 0x1C | level 6 fading warp 0x45 → BOWSER_3 (34), node 0x0A |
 
 An unfinished variant of 04 is in `wip/`: `wip/castle04.ttc_to_bt.1.m64` with `wip/castle04.st`, which ends short
@@ -48,6 +48,10 @@ of the Bob-omb Temple pipe.
 
 ## Notes
 
+- **13 is 4.10 since 2026-12-30: Hugex's -1 frame on the 4.13.**
+  - The inputs are the 4.13's up to frame 155. After that the walk and the jump kick onto the pad are new, and the pad
+    takes Mario on 269 instead of 270.
+  - The 4.13 is in `archive/castle-movement/`.
 - **00 is 4.70 since 2026-12-26: Hugex's -4 frames and -8 VIs on the 4.83.**
   - Three saves of 1, 2 and 1 frames. The inputs are the 4.83's up to frame 150.
   - Mupen from power-on: control on 148, the door on 289, the warp's trigger on 305: 141 frames and 301 VIs. Playful
